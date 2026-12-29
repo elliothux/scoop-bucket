@@ -1,12 +1,12 @@
 {
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Standalone CLI for inspecting, converting, editing, and rendering Office and PDF documents.",
   "homepage": "https://wasmoffice.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/elliothux/wasmoffice/releases/download/v0.0.5/wasmoffice-cli-windows-x64.zip",
-      "hash": "48b02d454c71a7be296b85b048644f76c4b30feec4ea8f821ee9485ea5be999a"
+      "url": "https://github.com/elliothux/wasmoffice/releases/download/v0.0.6/wasmoffice-cli-windows-x64.zip",
+      "hash": "f97ac0dd0b4c6b3f5507d4917900d5399ddef112a14e21f1500e441e52f8c1e5"
     }
   },
   "bin": "wasmoffice.exe",
